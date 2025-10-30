@@ -1,0 +1,7 @@
+{
+  "name": "Texto a Voz AI",
+  "description": "Una aplicación web que convierte texto en audio utilizando la API de Gemini. Escribe cualquier texto, selecciona una voz y escucha cómo cobra vida.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
